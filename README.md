@@ -1,0 +1,2 @@
+# Accelerated-Discovery-of-High-Performance-Zintl-Phase-Thermoelectrics-via-Hybrid-Machine-Learning
+This study constructs a dataset of 8,059 materials from the Materials Project and Boltzmann transport theory. We develop a hybrid model combining a Crystal Graph Convolutional Neural Network (CGCNN) with XGBoost to predict the power factor directly from crystal structure, bypassing costly density functional theory calculations. 
